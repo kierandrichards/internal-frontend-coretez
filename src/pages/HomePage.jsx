@@ -36,9 +36,15 @@ export default function HomePage() {
       <section className="relative bg-architectural-grid-fade border-b border-[#E2E8F0] overflow-hidden">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-20 sm:pt-28 sm:pb-24 text-center">
           <FadeIn>
-            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold tracking-wider uppercase text-[#0891B2] bg-[#ECFEFF] border border-[#00D8F6]/30">
-              BOUTIQUE ATTENTION • ENTERPRISE-GRADE ENGINEERING
-            </span>
+            <div className="inline-grid grid-cols-[42px_auto_42px] items-center gap-3 sm:gap-4">
+              <span className="h-px bg-gradient-to-r from-transparent to-[#2563EB]/40" aria-hidden="true" />
+              <p className="text-[11px] sm:text-xs font-bold tracking-[0.18em] uppercase text-[#475569]">
+                <span>Boutique attention</span>
+                <span className="mx-2 text-[#00B8D4]" aria-hidden="true">•</span>
+                <span>Enterprise-grade engineering</span>
+              </p>
+              <span className="h-px bg-gradient-to-l from-transparent to-[#00D8F6]/50" aria-hidden="true" />
+            </div>
           </FadeIn>
 
           <FadeIn delay={0.08}>
