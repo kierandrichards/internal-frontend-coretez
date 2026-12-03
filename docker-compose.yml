@@ -1,0 +1,24 @@
+services:
+  # Production-like local preview (built static bundle served via Nginx on http://localhost:8080)
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+
+  # Live-reload dev server for making tweaks locally (http://localhost:5173)
+  dev:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+    profiles:
+      - dev
