@@ -52,6 +52,41 @@ function AnimatedRoutes() {
 }
 
 export default function App() {
+  useEffect(() => {
+    let frameId = null;
+
+    const updateBrandMotifs = () => {
+      frameId = null;
+      const viewportHeight = window.innerHeight;
+
+      document.querySelectorAll('.bg-architectural-grid-fade').forEach((section) => {
+        const rect = section.getBoundingClientRect();
+        const visibleHeight = Math.max(0, Math.min(rect.bottom, viewportHeight) - Math.max(rect.top, 0));
+        const intersection = Math.min(1, visibleHeight / Math.min(rect.height, viewportHeight));
+        const centerOffset = (rect.top + rect.height / 2 - viewportHeight / 2) / viewportHeight;
+        const opacity = 0.08 + intersection * 0.12;
+        const parallaxY = Math.max(-28, Math.min(28, centerOffset * -36));
+
+        section.style.setProperty('--motif-opacity', opacity.toFixed(3));
+        section.style.setProperty('--motif-y', `${parallaxY.toFixed(1)}px`);
+      });
+    };
+
+    const requestMotifUpdate = () => {
+      if (frameId === null) frameId = window.requestAnimationFrame(updateBrandMotifs);
+    };
+
+    updateBrandMotifs();
+    window.addEventListener('scroll', requestMotifUpdate, { passive: true });
+    window.addEventListener('resize', requestMotifUpdate);
+
+    return () => {
+      window.removeEventListener('scroll', requestMotifUpdate);
+      window.removeEventListener('resize', requestMotifUpdate);
+      if (frameId !== null) window.cancelAnimationFrame(frameId);
+    };
+  }, []);
+
   return (
     <BrowserRouter>
       <ScrollToTop />
