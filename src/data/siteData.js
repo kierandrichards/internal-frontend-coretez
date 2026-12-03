@@ -1,7 +1,7 @@
 export const BRAND = {
   name: 'Coretez',
   domain: 'coretez.io',
-  email: 'hello@coretez.io',
+  email: 'info@coretez.io',
   slogan: 'Boutique attention. Enterprise-grade engineering.',
   logoUrl: 'https://coreteziositestore.blob.core.windows.net/site-data/coretez.io/staticlogos/Coretezwithgraphicnobackground.png',
   githubUrl: 'https://github.com/coretez-io',
