@@ -164,7 +164,7 @@ export const SERVICES = [
       'Continuity from board-level roadmap to internal and 3rd party teams',
       'Confident 3rd Party Supplier engagement',
       'Effective handover and upskilling of internal teams',
-      'Detailed documentation for all technical and operational processes'
+      'Detailed documentation for all technical and operational processes',
       'Tailored architectural guidance for your specific technical landscape'
     ],
   },
