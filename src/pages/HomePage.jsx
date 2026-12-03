@@ -48,9 +48,9 @@ export default function HomePage() {
           </FadeIn>
 
           <FadeIn delay={0.08}>
-            <h1 className="mt-7 text-4xl sm:text-5xl lg:text-[54px] font-semibold text-[#0B0F19] leading-[1.08] tracking-[-0.035em]">
+            <h1 className="mt-6 text-4xl sm:text-5xl lg:text-[56px] font-extrabold text-[#0B0F19] leading-[1.1] tracking-tight">
               <span className="block">From Idea</span>
-              <span className="mt-1 block text-[#2563EB]">to Reality</span>
+              <span className="mt-1 block">to Reality</span>
             </h1>
           </FadeIn>
 

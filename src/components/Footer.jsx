@@ -11,7 +11,7 @@ export default function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-4">
             <Link to="/" aria-label="Coretez Home">
-              <Logo className="h-8" showTagline />
+              <Logo className="h-30 sm:h-32" showTagline />
             </Link>
             <p className="mt-4 text-sm text-[#64748B] leading-relaxed max-w-sm">
               UK cloud, data, AI, and software engineering consultancy. Side-by-side delivery from first idea to full operational handover.

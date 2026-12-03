@@ -76,3 +76,34 @@
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
+
+/* Consistent editorial page-header hierarchy */
+.page-kicker {
+  display: inline-block;
+  color: #0891B2;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.page-heading {
+  margin-top: 0.75rem;
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  line-height: 1.04;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  color: #0B0F19;
+  text-wrap: balance;
+}
+
+.page-heading-accent {
+  color: #2563EB;
+}
+
+@media (min-width: 640px) {
+  .page-heading {
+    font-size: clamp(3rem, 5.2vw, 4.25rem);
+  }
+}

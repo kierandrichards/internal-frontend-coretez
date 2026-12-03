@@ -45,14 +45,15 @@ export const SERVICES = [
     icon: 'Cloud',
     deliverables: [
       'Azure & AWS Landing Zone architecture and Azure Policy governance',
-      'Zero-downtime private-to-public cloud migrations',
-      'Monolith-to-Kubernetes (AKS / EKS) containerisation & CI/CD automation',
+      'Private-to-Public cloud migrations',
+      'Monolith-to-Microservices (AKS / EKS) containerisation & CI/CD automation',
       'Microsoft Entra ID identity hardening, RBAC & network isolation',
     ],
     outcomes: [
-      'Production-ready Infrastructure as Code with zero manual portal drift',
-      '99.95%+ high-availability topology with automated DR playbooks',
+      'Production-ready repeatable Infrastructure as Code',
+      'High-Availability topology with automated DR playbooks',
       'Clear HLD/LLD architecture documentation your team can own',
+      'Increased Development Velocity and Team Autonomy'
     ],
   },
   {
@@ -66,14 +67,15 @@ export const SERVICES = [
     icon: 'TrendingDown',
     deliverables: [
       'Comprehensive cloud spend & architecture optimisation audit',
-      'Multi-tenant FinOps PowerBI & Azure Cost Management dashboards',
+      'Multi-tenant, Multi SubscriptionFinOps PowerBI & Azure Cost Management dashboards',
       'Automated non-production scaling, reserved instance & tag governance',
       'Ongoing cost anomaly alerting and unit-economics tracking',
     ],
     outcomes: [
-      'Proven 12%–32% immediate reductions in recurring cloud spend',
+      'Proven immediate reductions in recurring cloud spend',
       'Executive visibility across departments, tenants, and environments',
       'Self-enforcing budget guardrails baked into CI/CD pipelines',
+      'Actionable report insights for continuous cloud cost optimisation'
     ],
   },
   {
@@ -95,6 +97,7 @@ export const SERVICES = [
       'Single source of truth replacing manual spreadsheet workflows',
       'Strict tenant isolation and GDPR/public-sector compliance',
       'Self-service reporting built for non-technical stakeholders',
+      'Automated data pipelines for ETL and analytics workflows'
     ],
   },
   {
@@ -113,7 +116,7 @@ export const SERVICES = [
       'Prompt engineering, evaluation harnesses & data privacy guardrails',
     ],
     outcomes: [
-      'Up to 70% reduction in recurring AI inference costs via local models',
+      'Up to 70% reduction in recurring AI inference costs via local models or Azure AI Foundry',
       'Full data sovereignty for regulated legal and public-sector workloads',
       'Measurable accuracy and latency improvements on production assistants',
     ],
@@ -130,13 +133,14 @@ export const SERVICES = [
     deliverables: [
       'Full-stack React, TypeScript, C# (.NET) and Python application delivery',
       'Legacy system refactoring into modular APIs and serverless functions',
-      'Bespoke corporate websites and high-availability cloud hosting',
+      'Bespoke corporate websites, domain handling and high-availability cloud hosting via Azure Cloud & Google Cloud',
       'Automated testing suites, security scanning & DevOps pipelines',
     ],
     outcomes: [
-      'Software built to fit your processes—not rigid off-the-shelf workarounds',
+      'Software built to fit your processes not rigid off the shelf workarounds',
       'Clean, maintainable codebases delivered with zero vendor lock-in',
-      'Rapid iterative releases visible every week on your Kanban board',
+      'Rapid iterative releases visible every week on your Kanban board during the development cycle',
+      'Full transparency and collaboration throughout the project lifecycle',
     ],
   },
   {
@@ -152,12 +156,16 @@ export const SERVICES = [
       'Fractional CTO & Principal Cloud Architect strategic advisory',
       'Embedded technical role secondment for critical delivery programmes',
       'Technical interview support & capability assessments',
-      'Structured team training workshops, runbooks & full operational handover',
+      'Confident, self-sufficient internal technical team review and management',
+      'Supplier management and Tender Process oversight',
     ],
     outcomes: [
       'Senior architectural rigour without the overhead of a large agency',
-      'Confident, self-sufficient internal teams post-engagement',
-      'Continuity from board-level roadmap to hands-on code review',
+      'Continuity from board-level roadmap to internal and 3rd party teams',
+      'Confident 3rd Party Supplier engagement',
+      'Effective handover and upskilling of internal teams',
+      'Detailed documentation for all technical and operational processes'
+      'Tailored architectural guidance for your specific technical landscape'
     ],
   },
 ];

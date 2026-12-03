@@ -85,10 +85,10 @@ export default function LegalPage({ type = 'privacy' }) {
       <section className="bg-architectural-grid-fade border-b border-[#E2E8F0] py-16 sm:py-24">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
-            <span className="text-xs font-bold uppercase tracking-wider text-[#0891B2]">
+            <span className="page-kicker">
               LEGAL & GOVERNANCE
             </span>
-            <h1 className="mt-3 text-3xl sm:text-4xl font-extrabold text-[#0B0F19]">
+            <h1 className="page-heading text-3xl sm:text-4xl">
               {doc.title}
             </h1>
             <p className="mt-2 text-xs text-[#64748B]">Last updated: {doc.updated}</p>

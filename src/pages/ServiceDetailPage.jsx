@@ -24,10 +24,10 @@ export default function ServiceDetailPage() {
           </Link>
 
           <FadeIn>
-            <span className="text-xs font-bold uppercase tracking-wider text-[#0891B2]">
+            <span className="page-kicker">
               SERVICE PILLAR {service.number} • CORETEZ
             </span>
-            <h1 className="mt-3 text-3xl sm:text-5xl font-extrabold text-[#0B0F19]">
+            <h1 className="page-heading">
               {service.title}
             </h1>
             <p className="mt-4 text-lg text-[#64748B] leading-relaxed max-w-3xl">

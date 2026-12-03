@@ -10,10 +10,10 @@ export default function WorkPage() {
       <section className="bg-architectural-grid-fade border-b border-[#E2E8F0] py-16 sm:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn className="text-center max-w-3xl mx-auto">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#0891B2]">
+            <span className="page-kicker">
               PROVEN OUTCOMES • PUBLIC & PRIVATE SECTOR
             </span>
-            <h1 className="mt-3 text-4xl sm:text-5xl font-extrabold text-[#0B0F19]">
+            <h1 className="page-heading">
               Measurable Impact Across Cloud, Data & AI
             </h1>
             <p className="mt-4 text-lg text-[#64748B]">
