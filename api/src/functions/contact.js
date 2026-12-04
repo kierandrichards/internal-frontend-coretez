@@ -64,7 +64,7 @@ app.http('contact', {
           authority: `https://login.microsoftonline.com/${tenantId}`,
           clientId,
           clientCertificate: {
-            thumbprintSha1: thumbprint.replace(/:/g, '').toUpperCase(),
+            thumbprint: thumbprint.replace(/:/g, '').toUpperCase(),
             privateKey: extractPrivateKey(pfxBase64, process.env.M365_CERT_PFX_PASSPHRASE || ''),
           },
         },
