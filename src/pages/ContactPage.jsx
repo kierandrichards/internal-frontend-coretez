@@ -6,6 +6,8 @@ import { FadeIn, PageShell } from '../components/MotionHelpers';
 export default function ContactPage() {
   const [mode, setMode] = useState('review'); // 'review' | 'inquiry'
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState('');
   const [form, setForm] = useState({
     name: '',
     email: '',
@@ -14,9 +16,36 @@ export default function ContactPage() {
     brief: '',
   });
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
+    setSubmitting(true);
+    setSubmitError('');
+
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...form, mode }),
+      });
+
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) {
+        throw new Error(result.error || 'Unable to send your enquiry. Please try again.');
+      }
+
+      setSubmitted(true);
+      setForm({
+        name: '',
+        email: '',
+        organisation: '',
+        focus: 'Cloud Spend & Optimisation Review',
+        brief: '',
+      });
+    } catch (error) {
+      setSubmitError(error.message || 'Unable to send your enquiry. Please try again.');
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -232,11 +261,20 @@ export default function ContactPage() {
                       />
                     </div>
 
+                    {submitError && (
+                      <p className="text-red-500 text-sm mt-2">
+                        {submitError}
+                      </p>
+                    )}
+
                     <button
                       type="submit"
-                      className="w-full py-3.5 rounded-full text-sm font-semibold text-white bg-[#2563EB] hover:bg-[#1D4ED8] shadow-md transition-all"
+                      disabled={submitting}
+                      className="w-full py-3.5 rounded-full text-sm font-semibold text-white bg-[#2563EB] hover:bg-[#1D4ED8] disabled:opacity-60 disabled:cursor-not-allowed shadow-md transition-all"
                     >
-                      {mode === 'review'
+                      {submitting
+                        ? 'Submitting...'
+                        : mode === 'review'
                         ? 'Request Free 1-Hr Intro & Cloud Review'
                         : 'Send Inquiry'}
                     </button>
