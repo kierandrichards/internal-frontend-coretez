@@ -192,8 +192,8 @@ export const SOLUTIONS = [
   },
   {
     slug: 'legal-tech',
-    title: 'Software Providers',
-    badge: 'SOFTWARE PROVIDERS',
+    title: 'Legal-Tech',
+    badge: 'LEGAL-TECH',
     headline: 'High-Availability SaaS Modernisation & Sovereign AI for Legal Platforms',
     summary:
       'Deep experience leading enterprise legal software transformations migrating case management suites to public cloud, Kubernetes, and cost-effective local AI models.',
@@ -280,7 +280,7 @@ export const PROCESS_STAGES = [
 export const CASE_STUDIES = [
   {
     slug: 'legal-saas-cloud-ai-modernisation',
-    sector: 'PRIVATE SECTOR • SOFTWARE PROVIDERS',
+    sector: 'PRIVATE SECTOR • LEGAL-TECH',
     sectorColor: 'cyan',
     title: 'Legal Case Management SaaS Cloud & AI Modernisation',
     metrics: [
