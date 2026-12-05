@@ -180,7 +180,7 @@ export const SOLUTIONS = [
       'Helping UK public-sector organisations modernise legacy infrastructure, unify departmental data in Databricks, and achieve strict multi-tenant FinOps control.',
     highlights: [
       'Centralised Databricks DataLake platforms with strict tenant isolation',
-      'Adult Social Care & council data submission portals with Entra ID SSO',
+      'Local council data submission portals & with Entra ID SSO & Automated ETL',
       'Multi-tenant FinOps dashboards delivering 12%+ immediate spend reductions',
       'Full alignment with UK public-sector governance, security, and accessibility',
     ],
@@ -196,11 +196,11 @@ export const SOLUTIONS = [
     badge: 'LEGAL-TECH',
     headline: 'High-Availability SaaS Modernisation & Sovereign AI for Legal Platforms',
     summary:
-      'Deep experience leading enterprise legal software transformations migrating case management suites to public cloud, Kubernetes, and cost-effective local AI models.',
+      'Deep experience leading enterprise legal software transformations migrating SaaS hosted case management software to public cloud, Kubernetes, utilising cost-effective AI models.',
     highlights: [
-      'Private datacentre to Microsoft Azure cloud migrations with zero downtime',
+      'Private datacentre to Microsoft Azure cloud migrations',
       'Monolithic legal SaaS re-platforming to containerised Kubernetes microservices',
-      '70% AI spend reduction via local model hosting for sensitive legal documents',
+      '70% AI spend reduction via foundry based models',
       '32% overall cloud spend reduction through FinOps engineering',
     ],
     metrics: [
@@ -217,8 +217,8 @@ export const SOLUTIONS = [
     summary:
       'Giving growing software companies the cloud architecture, FinOps guardrails, and fractional technical leadership needed to pass enterprise procurement with confidence.',
     highlights: [
-      'Scalable multi-tenant Azure & AWS landing zones built in Terraform',
-      'CI/CD pipeline modernisation and automated security compliance checks',
+      'Scalable multi-tenant Azure landing zones built in Terraform',
+      'CI/CD pipeline modernisation via GitHub or Azure DevOps with automated security compliance checks',
       'Fractional CTO & Principal Architect guidance for key scaling milestones',
       'Structured runbooks and team handover as your engineering headcount grows',
     ],
