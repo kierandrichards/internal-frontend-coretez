@@ -33,7 +33,7 @@ export default function AboutPage() {
 						<p className="mt-5 text-lg text-[#64748B] leading-relaxed">
 							Coretez is an independent UK technology consultancy bridging the gap
 							between high-level cloud strategy and hands-on engineering delivery
-							across public-sector organisations, legal tech, and growing SaaS
+							across public-sector organisations, software providers, and growing SaaS
 							businesses.
 						</p>
 					</FadeIn>

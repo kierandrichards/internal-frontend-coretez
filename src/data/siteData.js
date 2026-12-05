@@ -9,7 +9,7 @@ export const BRAND = {
   ctaPrimary: 'Book Free 1-Hr Review',
   ctaHero: 'Book Free 1-Hr Intro & Cloud Review',
   heroSubcopy:
-    'Book a free 1-hour introductory consultancy session and cloud spend or optimisation review. No sales pressure—just practical architectural guidance tailored to your goals.',
+    'Book a free 1-hour introductory consultancy session and cloud spend or optimisation review. No sales pressure just practical architectural guidance tailored to your goals.',
 };
 
 export const PROOF_METRICS = [
@@ -41,7 +41,7 @@ export const SERVICES = [
     shortTitle: 'Cloud & Platform',
     tagline: 'Azure Landing Zones, Kubernetes & Infrastructure as Code',
     summary:
-      'Resilient, secure cloud architectures built with Terraform, Bicep, and Kubernetes—designed for least-privilege governance and long-term operational simplicity.',
+      'Resilient, secure cloud architectures built with Terraform, Bicep, and Kubernetes designed for least-privilege governance and long-term operational simplicity.',
     icon: 'Cloud',
     deliverables: [
       'Azure & AWS Landing Zone architecture and Azure Policy governance',
@@ -107,7 +107,7 @@ export const SERVICES = [
     shortTitle: 'AI Integration',
     tagline: 'Practical Cloud AI & Cost-Efficient Local Hardware Models',
     summary:
-      'Process-aligned AI engineering that balances capability, data privacy, and cost—whether deploying cloud foundation models or self-hosted local LLMs.',
+      'Process-aligned AI engineering that balances capability, data privacy, and costwhether deploying cloud foundation models or self-hosted local LLMs.',
     icon: 'Cpu',
     deliverables: [
       'AI readiness assessment & high-ROI workflow scoping',
@@ -150,7 +150,7 @@ export const SERVICES = [
     shortTitle: 'Advisory & Teams',
     tagline: 'Fractional Leadership, Embedded Architecture & Team Handover',
     summary:
-      'Hands-on principal engineering leadership embedded alongside your organisation—guiding strategy, bridging technical capability gaps, and upskilling your permanent team.',
+      'Hands-on principal engineering leadership embedded alongside your organisation guiding strategy, bridging technical capability gaps, and upskilling your permanent team.',
     icon: 'Users',
     deliverables: [
       'Fractional CTO & Principal Cloud Architect strategic advisory',
@@ -192,11 +192,11 @@ export const SOLUTIONS = [
   },
   {
     slug: 'legal-tech',
-    title: 'Legal Tech',
-    badge: 'LEGAL TECH',
+    title: 'Software Providers',
+    badge: 'SOFTWARE PROVIDERS',
     headline: 'High-Availability SaaS Modernisation & Sovereign AI for Legal Platforms',
     summary:
-      'Deep experience leading enterprise legal software transformations—migrating case management suites to public cloud, Kubernetes, and cost-effective local AI models.',
+      'Deep experience leading enterprise legal software transformations migrating case management suites to public cloud, Kubernetes, and cost-effective local AI models.',
     highlights: [
       'Private datacentre to Microsoft Azure cloud migrations with zero downtime',
       'Monolithic legal SaaS re-platforming to containerised Kubernetes microservices',
@@ -211,8 +211,8 @@ export const SOLUTIONS = [
   },
   {
     slug: 'saas-scaleups',
-    title: 'SaaS Scaleups',
-    badge: 'SAAS SCALEUPS',
+    title: 'Private Sector',
+    badge: 'PRIVATE SECTOR',
     headline: 'Enterprise-Grade Foundations Without Slowing Product Velocity',
     summary:
       'Giving growing software companies the cloud architecture, FinOps guardrails, and fractional technical leadership needed to pass enterprise procurement with confidence.',
@@ -280,7 +280,7 @@ export const PROCESS_STAGES = [
 export const CASE_STUDIES = [
   {
     slug: 'legal-saas-cloud-ai-modernisation',
-    sector: 'PRIVATE SECTOR • LEGAL TECH',
+    sector: 'PRIVATE SECTOR • SOFTWARE PROVIDERS',
     sectorColor: 'cyan',
     title: 'Legal Case Management SaaS Cloud & AI Modernisation',
     metrics: [
@@ -293,7 +293,7 @@ export const CASE_STUDIES = [
     challenge:
       'Legacy on-premises and private-cloud infrastructure created deployment bottlenecks and escalating hosting bills, while third-party LLM API costs were growing rapidly with adoption.',
     solution:
-      'Architected a zero-downtime migration to Microsoft Azure Kubernetes Service (AKS), applied FinOps rightsizing to cut cloud spend by 32%, and deployed local open-weight AI models—slashing AI inference spend by 70%.',
+      'Architected a zero-downtime migration to Microsoft Azure Kubernetes Service (AKS), applied FinOps rightsizing to cut cloud spend by 32%, and deployed local open weight AI models slashing AI inference spend by 70%.',
     technologies: ['Microsoft Azure', 'Kubernetes (AKS)', 'Terraform', 'Local LLMs', 'FinOps', 'CI/CD'],
   },
   {
@@ -311,21 +311,21 @@ export const CASE_STUDIES = [
     challenge:
       'Disparate reporting pipelines slowed statutory submissions, while shared Azure subscriptions lacked clear tenant-level cost visibility or automated budget guardrails.',
     solution:
-      'Designed and delivered a governed medallion Databricks DataLake paired with a multi-tenant FinOps PowerBI dashboard and Azure Policy controls—delivering an immediate 12% cloud spend reduction.',
+      'Designed and delivered a governed medallion Databricks DataLake paired with a multi tenant FinOps PowerBI dashboard and Azure Policy controls delivering an immediate 12% cloud spend reduction.',
     technologies: ['Azure Databricks', 'Microsoft Fabric', 'PowerBI', 'Azure Policy', 'Entra ID', 'Bicep'],
   },
   {
     slug: 'adult-social-care-submission-portal',
     sector: 'PUBLIC SECTOR • CUSTOM SOFTWARE',
     sectorColor: 'blue',
-    title: 'Adult Social Care Secure CSV Ingestion Portal',
+    title: 'Secure Data Platform Ingestion Portal',
     metrics: [
       { value: 'Entra ID', label: 'Single Sign-On' },
       { value: 'Automated', label: 'Data Lake Routing' },
       { value: 'Zero', label: 'Manual Handling' },
     ],
     useCase:
-      'Local councils required a simple, auditable way to submit quarterly Adult Social Care datasets directly into segregated cloud storage for downstream analytics.',
+      'Local councils required a simple, auditable way to submit quarterly unstructured datasets directly into segregated cloud storage for downstream analytics.',
     challenge:
       'Manual email and SFTP file exchanges created data validation errors, governance risks, and administrative delays for council teams.',
     solution:
@@ -349,7 +349,7 @@ export const INSIGHTS_ARTICLES = [
     date: 'October 2026',
     title: 'Cloud APIs vs. Local Hardware Models: Cutting AI Inference Spend by 70%',
     excerpt:
-      'When to route sensitive legal or public-sector workloads to self-hosted open-weight models—and how to benchmark accuracy before switching.',
+      'When to route sensitive legal or public-sector workloads to self-hosted open-weight models and how to benchmark accuracy before switching.',
   },
   {
     category: 'DATA ENGINEERING',
