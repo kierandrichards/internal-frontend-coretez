@@ -80,11 +80,18 @@ export default function HomePage() {
             </div>
           </FadeIn>
 
-          {/* 3-Column ROI Proof Bar */}
+          {/* ROI Proof Bar */}
           <FadeIn delay={0.26}>
-            <div className="mt-16 bg-white rounded-2xl border border-[#E2E8F0] shadow-card grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#E2E8F0]">
-              {PROOF_METRICS.map((metric) => (
-                <div key={metric.label} className="px-6 py-7 text-center">
+            <div className="mt-16 bg-white rounded-2xl border border-[#E2E8F0] shadow-card grid grid-cols-2 lg:grid-cols-4">
+              {PROOF_METRICS.map((metric, index) => (
+                <div
+                  key={metric.label}
+                  className={`min-h-[148px] px-4 sm:px-5 py-6 text-center flex flex-col justify-center ${
+                    index % 2 !== 0 ? 'border-l border-[#E2E8F0]' : ''
+                  } ${index > 1 ? 'border-t lg:border-t-0' : ''} ${
+                    index > 0 ? 'lg:border-l lg:border-[#E2E8F0]' : ''
+                  }`}
+                >
                   <div className={`text-3xl sm:text-4xl font-extrabold font-display ${metric.color}`}>
                     {metric.value}
                   </div>
