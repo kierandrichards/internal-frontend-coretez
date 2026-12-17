@@ -27,8 +27,8 @@ export const PROOF_METRICS = [
   },
   {
     value: '100%',
-    label: 'Kanban Transparency & Team Handover',
-    detail: 'HLD/LLD docs, runbooks & live enablement',
+    label: 'Unstructured Data to Structured AI Enabled',
+    detail: 'Converted unstructured data from multiple sources to structured formats for AI processing & analytics',
     color: 'text-[#00B8D4]',
   },
 ];
