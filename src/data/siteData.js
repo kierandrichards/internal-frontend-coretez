@@ -29,6 +29,13 @@ export const PROOF_METRICS = [
     value: '100%',
     label: 'Unstructured Data to Structured AI Enabled',
     detail: 'Converted unstructured data from multiple sources to structured formats for AI processing & analytics',
+    color: 'text-[#2563EB]',
+  },
+
+  {
+    value: '82%',
+    label: 'Reduction in Software Spend',
+    detail: 'Achieved through Open Source implementation or in house development',
     color: 'text-[#00B8D4]',
   },
 ];
