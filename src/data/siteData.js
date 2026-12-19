@@ -300,8 +300,8 @@ export const CASE_STUDIES = [
     challenge:
       'Legacy on-premises and private-cloud infrastructure created deployment bottlenecks and escalating hosting bills, while third-party LLM API costs were growing rapidly with adoption.',
     solution:
-      'Architected a zero-downtime migration to Microsoft Azure Kubernetes Service (AKS), applied FinOps rightsizing to cut cloud spend by 32%, and deployed local open weight AI models slashing AI inference spend by 70%.',
-    technologies: ['Microsoft Azure', 'Kubernetes (AKS)', 'Terraform', 'Local LLMs', 'FinOps', 'CI/CD'],
+      'Architected and migrated from a legacy monolithic application to a modern Microservices driven architecture for software using Azure Kubernetes service, while also leveraging PaaS, Serverless resources in the cloud for the rest of the hosting architecure, and applied FinOps rightsizing to cut cloud spend by 32%, and deployed local open weight AI models slashing AI inference spend by 70%.',
+    technologies: ['Microsoft Azure', 'Kubernetes (AKS)', 'Terraform', 'Local LLMs', 'FinOps', 'CI/CD', 'Serverless', 'Infrastructure as Code'],
   },
   {
     slug: 'public-sector-databricks-finops',
