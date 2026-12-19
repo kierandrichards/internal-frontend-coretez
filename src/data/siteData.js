@@ -339,6 +339,24 @@ export const CASE_STUDIES = [
       'Engineered a clean React web portal backed by C# Azure Functions and Microsoft Entra ID SSO, validating CSV schemas on upload and routing submissions directly into isolated Azure Data Lake containers.',
     technologies: ['React', 'C# Azure Functions', 'Azure Data Lake', 'Entra ID SSO', 'Azure Static Web Apps'],
   },
+  {
+    slug: 'private-local-llm-engineering-stack',
+    sector: 'PRIVATE SECTOR • AI ENGINEERING',
+    sectorColor: 'blue',
+    title: 'Private Local LLM Engineering Stack (Edge AI)',
+    metrics: [
+      { value: '85%', label: 'API Spend Eliminated' },
+      { value: 'Zero', label: 'External Code Leakage' },
+      { value: 'Local', label: 'IDE Agent Integration' },
+    ],
+    useCase:
+      'A software delivery team needed to scale AI-assisted coding, refactoring, and test generation across developers without incurring escalating per-seat SaaS licences or variable API-token costs.',
+    challenge:
+      'Commercial cloud coding assistants created unpredictable monthly spend and introduced intellectual-property and governance risks by transmitting source code to external third-party endpoints.',
+    solution:
+      'Architected and deployed a standardised local inference workflow using Ollama, open-weight coding models, and VS Code extensions or IDE agents on existing developer hardware, enabling private AI-assisted development with zero ongoing API fees.',
+    technologies: ['Ollama', 'Open-Weight LLMs', 'VS Code', 'Cline', 'Continue', 'Local Inference'],
+  },
 ];
 
 export const INSIGHTS_ARTICLES = [
