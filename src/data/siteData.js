@@ -307,7 +307,7 @@ export const CASE_STUDIES = [
     slug: 'legal-tech-it-service-transformation',
     sector: 'PRIVATE SECTOR • LEGAL-TECH',
     sectorColor: 'cyan',
-    title: 'Legal-Tech IT Service & Team Transformation',
+    title: 'Legal Firm Internal IT Service & Team Transformation',
     metrics: [
       { value: 'Hybrid', label: 'Remote & On-Site Service Team' },
       { value: 'People', label: 'Recruitment & Role Realignment' },
