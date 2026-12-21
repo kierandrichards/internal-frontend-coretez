@@ -222,7 +222,7 @@ export const SOLUTIONS = [
     badge: 'PRIVATE SECTOR',
     headline: 'Enterprise-Grade Foundations Without Slowing Product Velocity',
     summary:
-      'Giving growing software companies the cloud architecture, FinOps guardrails, and fractional technical leadership needed to pass enterprise procurement with confidence.',
+      'Giving growing businesses the cloud architecture, FinOps guardrails, and fractional technical leadership needed to pass enterprise procurement with confidence.',
     highlights: [
       'Scalable multi-tenant Azure landing zones built in Terraform',
       'CI/CD pipeline modernisation via GitHub or Azure DevOps with automated security compliance checks',
@@ -338,6 +338,42 @@ export const CASE_STUDIES = [
     solution:
       'Engineered a clean React web portal backed by C# Azure Functions and Microsoft Entra ID SSO, validating CSV schemas on upload and routing submissions directly into isolated Azure Data Lake containers.',
     technologies: ['React', 'C# Azure Functions', 'Azure Data Lake', 'Entra ID SSO', 'Azure Static Web Apps'],
+  },
+  {
+    slug: 'nhs-legacy-dotnet-data-warehouse-azure-modernisation',
+    sector: 'PUBLIC SECTOR • HEALTHCARE & CLOUD MODERNISATION',
+    sectorColor: 'blue',
+    title: 'NHS Legacy .NET & Data Warehouse Modernisation',
+    metrics: [
+      { value: 'VM to PaaS', label: 'Application Re-Architecture' },
+      { value: 'Azure SQL', label: 'Data Warehouse Migration' },
+      { value: 'Fabric', label: 'Internal & External Power BI' },
+    ],
+    useCase:
+      'A public-sector healthcare organisation needed to migrate legacy .NET applications and ageing on-premises SQL data warehouses from central NHS environments into a modern, secure Azure environment, supporting both internal teams and external reporting users.',
+    challenge:
+      'VM-hosted IIS applications and dated SQL warehouse infrastructure created operational overhead and constrained modernisation. ETL processes relied on manual work by the in-house data team, while application and database releases needed a faster, repeatable deployment process. The migration required a complete service re-architecture while maintaining application functionality, data integrity, and controlled access to reporting.',
+    solution:
+      'Re-architected the legacy VM-based estate onto Azure PaaS, migrating IIS-hosted .NET applications to Azure App Service and the on-premises SQL data warehouse to an Azure SQL-based platform. Created CI/CD pipelines for rapid, repeatable deployment of database solutions and GitHub Actions workflows to build and deploy .NET applications to App Service. Implemented Azure Data Factory pipelines to automate ETL previously performed manually by the in-house data team. Integrated Microsoft Fabric with internal and external Power BI workspaces to support governed reporting and analytics in the new secure environment.',
+    technologies: ['.NET', 'IIS', 'Azure App Service', 'Azure SQL', 'Azure Data Factory', 'ETL Automation', 'Microsoft Fabric', 'Power BI', 'GitHub Actions', 'CI/CD'],
+  },
+  {
+    slug: 'private-sector-entra-global-secure-access',
+    sector: 'PRIVATE SECTOR • IDENTITY & SECURITY',
+    sectorColor: 'cyan',
+    title: 'Microsoft Entra Global Secure Access (GSA) Rollout',
+    metrics: [
+      { value: 'Zero Trust', label: 'Identity-Centric Access' },
+      { value: 'Per-App', label: 'Private Application Access' },
+      { value: 'Unified', label: 'Access Policy & Visibility' },
+    ],
+    useCase:
+      'A private-sector business needed secure, consistent access to Microsoft 365, internet services, and private business applications for staff working across offices and remote locations.',
+    challenge:
+      'Traditional VPN connectivity and fragmented network controls made it difficult to apply consistent identity and device-based policies, limit access to individual applications, and maintain visibility across a distributed workforce.',
+    solution:
+      'Designed a phased Microsoft Entra Global Secure Access rollout covering Internet Access and Private Access, with private network connectors, client deployment, and application-specific access policies. Integrated Conditional Access and multifactor authentication, validated pilot access, and provided operational runbooks and team handover.',
+    technologies: ['Microsoft Entra ID', 'Global Secure Access', 'Entra Internet Access', 'Entra Private Access', 'Conditional Access', 'MFA'],
   },
   {
     slug: 'private-local-llm-engineering-stack',
