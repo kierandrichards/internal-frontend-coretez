@@ -287,6 +287,7 @@ export const PROCESS_STAGES = [
 export const CASE_STUDIES = [
   {
     slug: 'legal-saas-cloud-ai-modernisation',
+    solutionSlugs: ['legal-tech'],
     sector: 'PRIVATE SECTOR • LEGAL-TECH',
     sectorColor: 'cyan',
     title: 'Legal Case Management SaaS Cloud & AI Modernisation',
@@ -305,6 +306,7 @@ export const CASE_STUDIES = [
   },
   {
     slug: 'legal-tech-it-service-transformation',
+    solutionSlugs: ['legal-tech'],
     sector: 'PRIVATE SECTOR • LEGAL-TECH',
     sectorColor: 'cyan',
     title: 'Legal Firm Internal IT Service & Team Transformation',
@@ -323,7 +325,7 @@ export const CASE_STUDIES = [
   },
   {
     slug: 'public-sector-databricks-finops',
-    sector: 'PUBLIC SECTOR • DATA & FINOPS',
+    solutionSlugs: ['public-sector'],
     sector: 'PUBLIC SECTOR • DATA & FINOPS',
     sectorColor: 'blue',
     title: 'Centralised Databricks DataLake & Multi-Tenant FinOps',
@@ -342,6 +344,7 @@ export const CASE_STUDIES = [
   },
   {
     slug: 'adult-social-care-submission-portal',
+    solutionSlugs: ['public-sector'],
     sector: 'PUBLIC SECTOR • CUSTOM SOFTWARE',
     sectorColor: 'blue',
     title: 'Secure Data Platform Ingestion Portal',
@@ -360,6 +363,7 @@ export const CASE_STUDIES = [
   },
   {
     slug: 'nhs-legacy-dotnet-data-warehouse-azure-modernisation',
+    solutionSlugs: ['public-sector'],
     sector: 'PUBLIC SECTOR • HEALTHCARE & CLOUD MODERNISATION',
     sectorColor: 'blue',
     title: 'NHS Legacy .NET & Data Warehouse Modernisation',
@@ -378,6 +382,7 @@ export const CASE_STUDIES = [
   },
   {
     slug: 'private-sector-entra-global-secure-access',
+    solutionSlugs: ['saas-scaleups'],
     sector: 'PRIVATE SECTOR • IDENTITY & SECURITY',
     sectorColor: 'cyan',
     title: 'Microsoft Entra Global Secure Access (GSA) Rollout',
@@ -396,6 +401,7 @@ export const CASE_STUDIES = [
   },
   {
     slug: 'private-sector-azure-devops-gitops-release-transformation',
+    solutionSlugs: ['saas-scaleups'],
     sector: 'PRIVATE SECTOR • DEVOPS & RELEASE GOVERNANCE',
     sectorColor: 'blue',
     title: 'Azure DevOps GitOps & Release Management Transformation',
@@ -414,6 +420,7 @@ export const CASE_STUDIES = [
   },
   {
     slug: 'private-local-llm-engineering-stack',
+    solutionSlugs: ['saas-scaleups'],
     sector: 'PRIVATE SECTOR • AI ENGINEERING',
     sectorColor: 'blue',
     title: 'Private Local LLM Engineering Stack (Edge AI)',

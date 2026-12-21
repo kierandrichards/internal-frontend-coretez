@@ -1,10 +1,20 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
+import React, { useEffect } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { CASE_STUDIES, BRAND } from '../data/siteData';
 import { FadeIn, PageShell } from '../components/MotionHelpers';
 
 export default function WorkPage() {
+  const { hash } = useLocation();
+
+  useEffect(() => {
+    if (!hash) return;
+    const frame = requestAnimationFrame(() => {
+      document.getElementById(hash.slice(1))?.scrollIntoView({ behavior: 'instant', block: 'start' });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [hash]);
+
   return (
     <PageShell>
       <section className="bg-architectural-grid-fade border-b border-[#E2E8F0] py-16 sm:py-24">
@@ -24,7 +34,7 @@ export default function WorkPage() {
           <div className="mt-14 space-y-8">
             {CASE_STUDIES.map((cs, idx) => (
               <FadeIn key={cs.slug} delay={idx * 0.08}>
-                <article className="bg-white rounded-2xl border border-[#E2E8F0] p-7 sm:p-9 shadow-card hover:shadow-card-hover transition-shadow">
+                <article id={cs.slug} className="scroll-mt-28 bg-white rounded-2xl border border-[#E2E8F0] p-7 sm:p-9 shadow-card hover:shadow-card-hover transition-shadow">
                   <div className="flex flex-wrap items-center justify-between gap-4">
                     <span
                       className={`inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider ${
