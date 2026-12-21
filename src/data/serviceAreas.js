@@ -80,6 +80,33 @@ export const SERVICE_AREAS = {
   ],
   'ai-adoption-integration': [
     {
+      slug: 'ai-consulting-services', title: 'AI Consulting Services',
+      intro: 'Plan, implement and scale AI initiatives with practical support from consultants who work alongside your team. We help align technology and data decisions with your business goals and regulatory requirements. To date, we have delivered 27 end-to-end AI adoption programmes for enterprise teams.',
+      sections: [
+        { title: 'Assess feasibility and opportunities', description: 'We start with your business objectives and evaluate where AI could deliver value.', items: ['Identify and prioritise use cases with stakeholders and delivery teams.', 'Assess feasibility, data readiness, dependencies, cost and operational constraints.', 'Define success measures, risks and appropriate human oversight.'] },
+        { title: 'Build your AI roadmap', description: 'We turn the assessment into a practical plan for adoption, implementation and growth.', items: ['Recommend a sequenced roadmap, from early pilots to wider adoption.', 'Advise on technology selection, data strategy and model deployment options.', 'Consider privacy, security, governance and applicable regulatory requirements throughout the plan.'] },
+        { title: 'Implement, evaluate and scale', description: 'Our consultants can advise, embed with your team or support hands-on delivery.', items: ['Help integrate AI capabilities with existing systems and workflows.', 'Evaluate outcomes against agreed measures and address operational risks before scaling.', 'Provide documentation, knowledge transfer and guidance for ongoing ownership.'] },
+      ],
+    },
+    {
+      slug: 'ai-chatbot-development', title: 'AI Chatbot Development',
+      intro: 'Design and develop conversational AI assistants that help customers and teams find relevant answers. We work alongside you to build chatbots around your users, information and support processes.',
+      sections: [
+        { title: 'Discover the right use cases', description: 'We start by understanding the conversations your users need to have and where an assistant can add value.', items: ['Review customer requests, existing support workflows and opportunities for automation.', 'Identify suitable knowledge sources, integrations and the limits of what the chatbot should handle.', 'Define success measures, accessibility needs and routes to human support.'] },
+        { title: 'Design and develop your chatbot', description: 'We select and integrate appropriate conversational AI capabilities for your requirements.', items: ['Use generative AI, natural language processing or machine learning where they are appropriate to the task.', 'Connect the assistant to approved content and existing systems to provide relevant, context-aware responses.', 'Design clear user journeys, including escalation when the assistant cannot help.'] },
+        { title: 'Evaluate, improve and hand over', description: 'We help you test the experience and establish the controls needed to operate it responsibly.', items: ['Evaluate answer quality, response times and common failure cases against representative requests.', 'Consider privacy, access controls and human oversight throughout delivery.', 'Provide documentation, monitoring guidance and knowledge transfer for your team.'] },
+      ],
+    },
+    {
+      slug: 'ai-software-development', title: 'AI Software Development Services',
+      intro: 'Build AI-powered software tailored to your organisation. We combine practical consultancy and engineering to help you improve workflows, support decisions and connect new capabilities to the systems you already use.',
+      sections: [
+        { title: 'Shape the solution', description: 'We work with your stakeholders to define a practical scope and understand the data and systems involved.', items: ['Identify opportunities for intelligent automation, analytics and decision support.', 'Assess data readiness, integration needs, security and operational constraints.', 'Agree success measures, delivery priorities and appropriate human review.'] },
+        { title: 'Develop and integrate', description: 'Our engineers can build a pilot, extend an existing product or deliver a tailored application alongside your team.', items: ['Design AI-enabled software and integrations around your existing workflows and systems.', 'Develop analytics and automation capabilities using approaches suited to the problem.', 'Plan for scalability, reliability, testing and maintainable deployment.'] },
+        { title: 'Evaluate and enable your team', description: 'We focus on measurable results and a solution your organisation can maintain after handover.', items: ['Test outputs against representative scenarios and agreed success measures.', 'Document data flows, operating procedures, monitoring and ownership.', 'Provide knowledge transfer and a roadmap for continued improvement.'] },
+      ],
+    },
+    {
       slug: 'ai-readiness-and-strategy', title: 'AI Readiness & Strategy',
       intro: 'Identify where AI can support your organisation, and establish the foundations for responsible, measurable adoption.',
       sections: [
