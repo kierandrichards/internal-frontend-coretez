@@ -395,6 +395,24 @@ export const CASE_STUDIES = [
     technologies: ['Microsoft Entra ID', 'Global Secure Access', 'Entra Internet Access', 'Entra Private Access', 'Conditional Access', 'MFA'],
   },
   {
+    slug: 'private-sector-azure-devops-gitops-release-transformation',
+    sector: 'PRIVATE SECTOR • DEVOPS & RELEASE GOVERNANCE',
+    sectorColor: 'blue',
+    title: 'Azure DevOps GitOps & Release Management Transformation',
+    metrics: [
+      { value: '4', label: 'Dev, UAT, Limited Availability & Prod Environments' },
+      { value: 'CI/CD', label: 'Controlled Build & Release Pipelines' },
+      { value: 'Jira', label: 'Logged Changes & Approval Traceability' },
+    ],
+    useCase:
+      'A private-sector software development team needed to introduce a structured delivery model for a monolithic application, replacing direct commits to main and deployments straight into production with controlled, auditable releases.',
+    challenge:
+      'A single-branch workflow and direct production deployments left limited opportunity for peer review, user acceptance testing, or staged release validation. Dedicated environments and a consistent approval process were needed to separate development activity from production changes.',
+    solution:
+      'Implemented a GitOps-oriented delivery structure in Azure DevOps with protected environment branches and pull-request reviews for controlled promotion between stages. Created CI/CD pipelines and provisioned separate development, UAT, limited-availability, and production infrastructure and environments. Established a staged release process with changes, pull requests, and release approvals logged and tracked through Jira, providing clear traceability from development work to production deployment.',
+    technologies: ['Azure DevOps', 'Azure Repos', 'Azure Pipelines', 'GitOps', 'CI/CD', 'Pull Requests', 'Jira', 'Environment Provisioning'],
+  },
+  {
     slug: 'private-local-llm-engineering-stack',
     sector: 'PRIVATE SECTOR • AI ENGINEERING',
     sectorColor: 'blue',
