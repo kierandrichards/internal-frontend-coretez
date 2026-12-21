@@ -143,6 +143,26 @@ export const SERVICE_AREAS = {
   ],
   'virtual-cto-embedded-teams': [
     {
+      slug: 'technical-recruitment-and-contractor-alignment', title: 'Technical Recruitment & Temporary Contractor Alignment',
+      intro: 'Find the technical skills your organisation needs, whether you are building a permanent team or seeking temporary support for a delivery programme. Recruitment support and contractor alignment are subject to availability; we discuss your requirements and confirm what support is available before making any commitments.',
+      sections: [
+        { title: 'Define the skills and roles you need', description: 'We work with your stakeholders to understand the work, the existing team and the capabilities required.', items: ['Review delivery priorities, technical capability gaps and team structure.', 'Help define role responsibilities, relevant skills and practical selection criteria.', 'Consider how permanent hires and temporary support could complement your existing team.'] },
+        { title: 'Technical recruitment support', description: 'We can support your recruitment process with a technical perspective, subject to availability.', items: ['Help develop role descriptions and interview or assessment criteria.', 'Support technical interviews and provide feedback against agreed requirements.', 'Advise on onboarding, role alignment and development needs for new team members.'] },
+        { title: 'Temporary contractor alignment', description: 'Where suitable people are available, we can help align temporary contractor support to your project and team.', items: ['Discuss the required expertise, scope, working arrangements and expected duration.', 'Help assess the suitability and availability of potential contractor support.', 'Agree responsibilities and handover expectations before an engagement begins; availability is not guaranteed.'] },
+        { title: 'Working alongside your organisation', description: 'Our approach is collaborative and designed to support lasting ownership within your team.', items: ['Coordinate with your hiring managers, delivery leads and existing suppliers.', 'Support knowledge transfer and clear documentation during an engagement.', 'Review progress and next steps with your team as requirements change.'] },
+      ],
+    },
+    {
+      slug: 'saas-to-saas-transition-support', title: 'SaaS-to-SaaS Transition Support',
+      intro: 'Moving from one SaaS platform to another takes more than selecting a replacement. We provide project ownership, Kanban delivery management and technical guidance throughout the transition, working alongside your team and suppliers.',
+      sections: [
+        { title: 'Discovery and transition planning', description: 'We help you understand the current service, the target platform and the work needed to move between them.', items: ['Review business processes, users, data, integrations and contractual dependencies.', 'Identify migration risks, responsibilities, acceptance criteria and key decisions with stakeholders.', 'Build a practical transition plan covering delivery, testing, cutover and handover.'] },
+        { title: 'Project ownership and Kanban delivery', description: 'We provide a clear point of ownership and a transparent way to manage the work from discovery through to go-live.', items: ['Maintain a Kanban board with priorities, progress, blockers and ownership visible to stakeholders.', 'Coordinate internal teams, outgoing and incoming SaaS providers, and other suppliers.', 'Facilitate regular updates, manage dependencies and track risks, decisions and actions.'] },
+        { title: 'Technical guidance and migration assurance', description: 'We support the technical decisions and coordination required for a reliable transition.', items: ['Review data export, mapping, migration and validation requirements with the relevant providers.', 'Assess identity, access, integrations, security and reporting needs for the target service.', 'Plan testing, user acceptance, cutover and contingency arrangements with your team and suppliers.'] },
+        { title: 'A practical example: practice management', description: 'A move between practice management platforms can involve sensitive business data, established workflows and several suppliers.', items: ['Coordinate the transition of records and associated workflows between the outgoing and incoming platforms.', 'Help stakeholders agree how integrations, permissions and reporting will work in the new service.', 'Support readiness reviews, knowledge transfer and operational handover after go-live.'] },
+      ],
+    },
+    {
       slug: 'virtual-cto-and-technical-strategy', title: 'Virtual CTO & Technical Strategy',
       intro: 'Get experienced technical leadership when you need it, with advice grounded in your business goals and delivery realities.',
       sections: [
@@ -151,7 +171,7 @@ export const SERVICE_AREAS = {
       ],
     },
     {
-      slug: 'embedded-teams-and-secondment', title: 'Embedded Teams & Secondment',
+      slug: 'embedded-teams-and-secondment', title: 'Embedded Teams',
       intro: 'Extend your team with hands-on expertise while building capability within your organisation.',
       sections: [
         { title: 'The right support for your team', description: 'We agree roles, responsibilities and ways of working around your delivery needs.', items: ['Provide embedded architecture, engineering or service-management support.', 'Help assess capability gaps and support recruitment or role development.', 'Work collaboratively with internal teams and existing suppliers.'] },
