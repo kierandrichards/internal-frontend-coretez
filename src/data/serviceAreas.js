@@ -11,6 +11,28 @@ export const SERVICE_AREAS = {
       ],
     },
     {
+      slug: 'cloud-modernisation', title: 'Cloud Modernisation',
+      intro: 'Modernise your cloud environment with a clear roadmap and practical engineering support. We work alongside your team to improve security, resilience and cost visibility while preparing workloads for future needs.',
+      sections: [
+        { title: 'Assessment and modernisation roadmap', description: 'We review your current environment, infrastructure and applications to identify where change will deliver the most value.', items: ['Assess workloads, dependencies, operational risks and readiness to support AI workloads.', 'Define a target architecture and a prioritised roadmap with clear sequencing and ownership.', 'Agree an approach to delivery that reflects business needs, constraints and your existing investment.'] },
+        { title: 'Cloud governance and security', description: 'We design and implement governance that gives teams the freedom to deliver within appropriate security and compliance boundaries.', items: ['Establish access controls, security policies and automated guardrails suited to your organisation.', 'Improve visibility into resource usage, cost and compliance across your cloud environment.', 'Document policies and responsibilities so your team can maintain them.'] },
+        { title: 'FinOps and cost optimisation', description: 'We apply FinOps practices to help reduce waste while respecting your performance and service requirements.', items: ['Set up continuous cost monitoring and review resource usage against agreed budgets.', 'Use AI-assisted anomaly detection and rightsizing recommendations where appropriate.', 'Prioritise improvements with your team, considering cost, performance and resilience trade-offs.'] },
+        { title: 'Disaster recovery', description: 'We help protect critical applications and data with recovery arrangements designed around your business needs.', items: ['Assess dependencies and agree recovery objectives for critical workloads.', 'Design and implement scalable backup and recovery processes with automation where appropriate.', 'Test recovery plans and provide runbooks for your operational team.'] },
+        { title: 'Infrastructure automation', description: 'We build repeatable infrastructure workflows that make environments easier to provision, manage and evolve.', items: ['Develop infrastructure-as-code pipelines to provision and configure resources consistently.', 'Support automated scaling and deployment processes suited to each workload.', 'Introduce monitoring and, where appropriate, AI-assisted analysis to flag configuration drift and failures for investigation.'] },
+        { title: 'High-availability architecture', description: 'Where availability requirements justify it, we design services to remain resilient as demand and conditions change.', items: ['Assess availability, capacity and recovery requirements with stakeholders.', 'Design and implement load balancing, redundancy and automatic failover where appropriate.', 'Validate the architecture and document ongoing monitoring and operational responsibilities.'] },
+      ],
+    },
+    {
+      slug: 'well-architected-review', title: 'Well-Architected Review (WAF)',
+      intro: 'Understand how your cloud workloads align with recognised architecture guidance and identify practical improvements. We review your environment against the relevant AWS, Azure or Google Cloud well-architected framework, then work with your team on a prioritised path forward.',
+      sections: [
+        { title: 'Understand your environment', description: 'We begin with your business objectives, existing architecture and operational requirements so the review is grounded in how your services are used.', items: ['Agree the workloads, environments and cloud platforms in scope.', 'Review available architecture documentation, configurations, monitoring and operational practices with your team.', 'Identify business priorities, constraints, dependencies and areas of concern.'] },
+        { title: 'Review architecture and operations', description: 'We assess the areas relevant to your workloads using the selected cloud provider’s well-architected guidance.', items: ['Review identity, access, network security and governance controls.', 'Assess resilience, backup, recovery and availability arrangements.', 'Examine performance, capacity and cost-efficiency opportunities alongside operational processes.', 'Consider sustainability and other provider-specific guidance where relevant.'] },
+        { title: 'A practical improvement roadmap', description: 'We turn the findings into a clear, sequenced plan that balances risk, cost and delivery effort.', items: ['Document findings, risks, recommendations and the context behind each decision.', 'Prioritise actions with suggested sequencing and ownership for your team.', 'Identify quick wins and longer-term improvements without disrupting critical services.'] },
+        { title: 'Support beyond the review', description: 'Our consultants can provide independent advice or work alongside your team to implement agreed improvements.', items: ['Support architecture design, remediation and validation of changes.', 'Provide documentation, runbooks and knowledge transfer.', 'Help establish a repeatable review process as workloads and requirements evolve.'] },
+      ],
+    },
+    {
       slug: 'cloud-platform-and-landing-zones', title: 'Cloud Platforms & Landing Zones',
       intro: 'Build a secure, repeatable cloud foundation that supports delivery without losing sight of governance or operational ownership.',
       sections: [
