@@ -110,7 +110,7 @@ export const SERVICES = [
   {
     slug: 'ai-adoption-integration',
     number: '04',
-    title: 'AI Adoption & Integration',
+    title: 'Applied AI, Adoption & Integration',
     shortTitle: 'AI Integration',
     tagline: 'Practical Cloud AI & Cost-Efficient Local Hardware Models',
     summary:
