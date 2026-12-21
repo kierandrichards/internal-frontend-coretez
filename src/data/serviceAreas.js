@@ -11,6 +11,28 @@ export const SERVICE_AREAS = {
       ],
     },
     {
+      slug: 'cloud-modernisation', title: 'Cloud Modernisation',
+      intro: 'Modernise your cloud environment with a clear roadmap and practical engineering support. We work alongside your team to improve security, resilience and cost visibility while preparing workloads for future needs.',
+      sections: [
+        { title: 'Assessment and modernisation roadmap', description: 'We review your current environment, infrastructure and applications to identify where change will deliver the most value.', items: ['Assess workloads, dependencies, operational risks and readiness to support AI workloads.', 'Define a target architecture and a prioritised roadmap with clear sequencing and ownership.', 'Agree an approach to delivery that reflects business needs, constraints and your existing investment.'] },
+        { title: 'Cloud governance and security', description: 'We design and implement governance that gives teams the freedom to deliver within appropriate security and compliance boundaries.', items: ['Establish access controls, security policies and automated guardrails suited to your organisation.', 'Improve visibility into resource usage, cost and compliance across your cloud environment.', 'Document policies and responsibilities so your team can maintain them.'] },
+        { title: 'FinOps and cost optimisation', description: 'We apply FinOps practices to help reduce waste while respecting your performance and service requirements.', items: ['Set up continuous cost monitoring and review resource usage against agreed budgets.', 'Use AI-assisted anomaly detection and rightsizing recommendations where appropriate.', 'Prioritise improvements with your team, considering cost, performance and resilience trade-offs.'] },
+        { title: 'Disaster recovery', description: 'We help protect critical applications and data with recovery arrangements designed around your business needs.', items: ['Assess dependencies and agree recovery objectives for critical workloads.', 'Design and implement scalable backup and recovery processes with automation where appropriate.', 'Test recovery plans and provide runbooks for your operational team.'] },
+        { title: 'Infrastructure automation', description: 'We build repeatable infrastructure workflows that make environments easier to provision, manage and evolve.', items: ['Develop infrastructure-as-code pipelines to provision and configure resources consistently.', 'Support automated scaling and deployment processes suited to each workload.', 'Introduce monitoring and, where appropriate, AI-assisted analysis to flag configuration drift and failures for investigation.'] },
+        { title: 'High-availability architecture', description: 'Where availability requirements justify it, we design services to remain resilient as demand and conditions change.', items: ['Assess availability, capacity and recovery requirements with stakeholders.', 'Design and implement load balancing, redundancy and automatic failover where appropriate.', 'Validate the architecture and document ongoing monitoring and operational responsibilities.'] },
+      ],
+    },
+    {
+      slug: 'well-architected-review', title: 'Well-Architected Review (WAF)',
+      intro: 'Understand how your cloud workloads align with recognised architecture guidance and identify practical improvements. We review your environment against the relevant AWS, Azure or Google Cloud well-architected framework, then work with your team on a prioritised path forward.',
+      sections: [
+        { title: 'Understand your environment', description: 'We begin with your business objectives, existing architecture and operational requirements so the review is grounded in how your services are used.', items: ['Agree the workloads, environments and cloud platforms in scope.', 'Review available architecture documentation, configurations, monitoring and operational practices with your team.', 'Identify business priorities, constraints, dependencies and areas of concern.'] },
+        { title: 'Review architecture and operations', description: 'We assess the areas relevant to your workloads using the selected cloud provider’s well-architected guidance.', items: ['Review identity, access, network security and governance controls.', 'Assess resilience, backup, recovery and availability arrangements.', 'Examine performance, capacity and cost-efficiency opportunities alongside operational processes.', 'Consider sustainability and other provider-specific guidance where relevant.'] },
+        { title: 'A practical improvement roadmap', description: 'We turn the findings into a clear, sequenced plan that balances risk, cost and delivery effort.', items: ['Document findings, risks, recommendations and the context behind each decision.', 'Prioritise actions with suggested sequencing and ownership for your team.', 'Identify quick wins and longer-term improvements without disrupting critical services.'] },
+        { title: 'Support beyond the review', description: 'Our consultants can provide independent advice or work alongside your team to implement agreed improvements.', items: ['Support architecture design, remediation and validation of changes.', 'Provide documentation, runbooks and knowledge transfer.', 'Help establish a repeatable review process as workloads and requirements evolve.'] },
+      ],
+    },
+    {
       slug: 'cloud-platform-and-landing-zones', title: 'Cloud Platforms & Landing Zones',
       intro: 'Build a secure, repeatable cloud foundation that supports delivery without losing sight of governance or operational ownership.',
       sections: [
@@ -58,6 +80,33 @@ export const SERVICE_AREAS = {
   ],
   'ai-adoption-integration': [
     {
+      slug: 'ai-consulting-services', title: 'AI Consulting Services',
+      intro: 'Plan, implement and scale AI initiatives with practical support from consultants who work alongside your team. We help align technology and data decisions with your business goals and regulatory requirements. To date, we have delivered 27 end-to-end AI adoption programmes for enterprise teams.',
+      sections: [
+        { title: 'Assess feasibility and opportunities', description: 'We start with your business objectives and evaluate where AI could deliver value.', items: ['Identify and prioritise use cases with stakeholders and delivery teams.', 'Assess feasibility, data readiness, dependencies, cost and operational constraints.', 'Define success measures, risks and appropriate human oversight.'] },
+        { title: 'Build your AI roadmap', description: 'We turn the assessment into a practical plan for adoption, implementation and growth.', items: ['Recommend a sequenced roadmap, from early pilots to wider adoption.', 'Advise on technology selection, data strategy and model deployment options.', 'Consider privacy, security, governance and applicable regulatory requirements throughout the plan.'] },
+        { title: 'Implement, evaluate and scale', description: 'Our consultants can advise, embed with your team or support hands-on delivery.', items: ['Help integrate AI capabilities with existing systems and workflows.', 'Evaluate outcomes against agreed measures and address operational risks before scaling.', 'Provide documentation, knowledge transfer and guidance for ongoing ownership.'] },
+      ],
+    },
+    {
+      slug: 'ai-chatbot-development', title: 'AI Chatbot Development',
+      intro: 'Design and develop conversational AI assistants that help customers and teams find relevant answers. We work alongside you to build chatbots around your users, information and support processes.',
+      sections: [
+        { title: 'Discover the right use cases', description: 'We start by understanding the conversations your users need to have and where an assistant can add value.', items: ['Review customer requests, existing support workflows and opportunities for automation.', 'Identify suitable knowledge sources, integrations and the limits of what the chatbot should handle.', 'Define success measures, accessibility needs and routes to human support.'] },
+        { title: 'Design and develop your chatbot', description: 'We select and integrate appropriate conversational AI capabilities for your requirements.', items: ['Use generative AI, natural language processing or machine learning where they are appropriate to the task.', 'Connect the assistant to approved content and existing systems to provide relevant, context-aware responses.', 'Design clear user journeys, including escalation when the assistant cannot help.'] },
+        { title: 'Evaluate, improve and hand over', description: 'We help you test the experience and establish the controls needed to operate it responsibly.', items: ['Evaluate answer quality, response times and common failure cases against representative requests.', 'Consider privacy, access controls and human oversight throughout delivery.', 'Provide documentation, monitoring guidance and knowledge transfer for your team.'] },
+      ],
+    },
+    {
+      slug: 'ai-software-development', title: 'AI Software Development Services',
+      intro: 'Build AI-powered software tailored to your organisation. We combine practical consultancy and engineering to help you improve workflows, support decisions and connect new capabilities to the systems you already use.',
+      sections: [
+        { title: 'Shape the solution', description: 'We work with your stakeholders to define a practical scope and understand the data and systems involved.', items: ['Identify opportunities for intelligent automation, analytics and decision support.', 'Assess data readiness, integration needs, security and operational constraints.', 'Agree success measures, delivery priorities and appropriate human review.'] },
+        { title: 'Develop and integrate', description: 'Our engineers can build a pilot, extend an existing product or deliver a tailored application alongside your team.', items: ['Design AI-enabled software and integrations around your existing workflows and systems.', 'Develop analytics and automation capabilities using approaches suited to the problem.', 'Plan for scalability, reliability, testing and maintainable deployment.'] },
+        { title: 'Evaluate and enable your team', description: 'We focus on measurable results and a solution your organisation can maintain after handover.', items: ['Test outputs against representative scenarios and agreed success measures.', 'Document data flows, operating procedures, monitoring and ownership.', 'Provide knowledge transfer and a roadmap for continued improvement.'] },
+      ],
+    },
+    {
       slug: 'ai-readiness-and-strategy', title: 'AI Readiness & Strategy',
       intro: 'Identify where AI can support your organisation, and establish the foundations for responsible, measurable adoption.',
       sections: [
@@ -94,6 +143,26 @@ export const SERVICE_AREAS = {
   ],
   'virtual-cto-embedded-teams': [
     {
+      slug: 'technical-recruitment-and-contractor-alignment', title: 'Technical Recruitment & Temporary Contractor Alignment',
+      intro: 'Find the technical skills your organisation needs, whether you are building a permanent team or seeking temporary support for a delivery programme. Recruitment support and contractor alignment are subject to availability; we discuss your requirements and confirm what support is available before making any commitments.',
+      sections: [
+        { title: 'Define the skills and roles you need', description: 'We work with your stakeholders to understand the work, the existing team and the capabilities required.', items: ['Review delivery priorities, technical capability gaps and team structure.', 'Help define role responsibilities, relevant skills and practical selection criteria.', 'Consider how permanent hires and temporary support could complement your existing team.'] },
+        { title: 'Technical recruitment support', description: 'We can support your recruitment process with a technical perspective, subject to availability.', items: ['Help develop role descriptions and interview or assessment criteria.', 'Support technical interviews and provide feedback against agreed requirements.', 'Advise on onboarding, role alignment and development needs for new team members.'] },
+        { title: 'Temporary contractor alignment', description: 'Where suitable people are available, we can help align temporary contractor support to your project and team.', items: ['Discuss the required expertise, scope, working arrangements and expected duration.', 'Help assess the suitability and availability of potential contractor support.', 'Agree responsibilities and handover expectations before an engagement begins; availability is not guaranteed.'] },
+        { title: 'Working alongside your organisation', description: 'Our approach is collaborative and designed to support lasting ownership within your team.', items: ['Coordinate with your hiring managers, delivery leads and existing suppliers.', 'Support knowledge transfer and clear documentation during an engagement.', 'Review progress and next steps with your team as requirements change.'] },
+      ],
+    },
+    {
+      slug: 'saas-to-saas-transition-support', title: 'SaaS-to-SaaS Transition Support',
+      intro: 'Moving from one SaaS platform to another takes more than selecting a replacement. We provide project ownership, Kanban delivery management and technical guidance throughout the transition, working alongside your team and suppliers.',
+      sections: [
+        { title: 'Discovery and transition planning', description: 'We help you understand the current service, the target platform and the work needed to move between them.', items: ['Review business processes, users, data, integrations and contractual dependencies.', 'Identify migration risks, responsibilities, acceptance criteria and key decisions with stakeholders.', 'Build a practical transition plan covering delivery, testing, cutover and handover.'] },
+        { title: 'Project ownership and Kanban delivery', description: 'We provide a clear point of ownership and a transparent way to manage the work from discovery through to go-live.', items: ['Maintain a Kanban board with priorities, progress, blockers and ownership visible to stakeholders.', 'Coordinate internal teams, outgoing and incoming SaaS providers, and other suppliers.', 'Facilitate regular updates, manage dependencies and track risks, decisions and actions.'] },
+        { title: 'Technical guidance and migration assurance', description: 'We support the technical decisions and coordination required for a reliable transition.', items: ['Review data export, mapping, migration and validation requirements with the relevant providers.', 'Assess identity, access, integrations, security and reporting needs for the target service.', 'Plan testing, user acceptance, cutover and contingency arrangements with your team and suppliers.'] },
+        { title: 'A practical example: practice management', description: 'A move between practice management platforms can involve sensitive business data, established workflows and several suppliers.', items: ['Coordinate the transition of records and associated workflows between the outgoing and incoming platforms.', 'Help stakeholders agree how integrations, permissions and reporting will work in the new service.', 'Support readiness reviews, knowledge transfer and operational handover after go-live.'] },
+      ],
+    },
+    {
       slug: 'virtual-cto-and-technical-strategy', title: 'Virtual CTO & Technical Strategy',
       intro: 'Get experienced technical leadership when you need it, with advice grounded in your business goals and delivery realities.',
       sections: [
@@ -102,7 +171,7 @@ export const SERVICE_AREAS = {
       ],
     },
     {
-      slug: 'embedded-teams-and-secondment', title: 'Embedded Teams & Secondment',
+      slug: 'embedded-teams-and-secondment', title: 'Embedded Teams',
       intro: 'Extend your team with hands-on expertise while building capability within your organisation.',
       sections: [
         { title: 'The right support for your team', description: 'We agree roles, responsibilities and ways of working around your delivery needs.', items: ['Provide embedded architecture, engineering or service-management support.', 'Help assess capability gaps and support recruitment or role development.', 'Work collaboratively with internal teams and existing suppliers.'] },
