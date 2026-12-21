@@ -6,6 +6,7 @@ import Footer from './components/Footer';
 import HomePage from './pages/HomePage';
 import ServicesPage from './pages/ServicesPage';
 import ServiceDetailPage from './pages/ServiceDetailPage';
+import ServiceAreaPage from './pages/ServiceAreaPage';
 import SolutionsPage from './pages/SolutionsPage';
 import ProcessPage from './pages/ProcessPage';
 import WorkPage from './pages/WorkPage';
@@ -31,6 +32,7 @@ function AnimatedRoutes() {
         <Route path="/" element={<HomePage />} />
         <Route path="/services" element={<ServicesPage />} />
         <Route path="/services/:slug" element={<ServiceDetailPage />} />
+        <Route path="/services/:slug/:areaSlug" element={<ServiceAreaPage />} />
         <Route path="/solutions" element={<SolutionsPage />} />
         <Route path="/solutions/:slug" element={<SolutionsPage />} />
         <Route path="/process" element={<ProcessPage />} />
