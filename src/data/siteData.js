@@ -304,7 +304,26 @@ export const CASE_STUDIES = [
     technologies: ['Microsoft Azure', 'Kubernetes (AKS)', 'Terraform', 'Local LLMs', 'FinOps', 'CI/CD', 'Serverless', 'Infrastructure as Code'],
   },
   {
+    slug: 'legal-tech-it-service-transformation',
+    sector: 'PRIVATE SECTOR • LEGAL-TECH',
+    sectorColor: 'cyan',
+    title: 'Legal-Tech IT Service & Team Transformation',
+    metrics: [
+      { value: 'Hybrid', label: 'Remote & On-Site Service Team' },
+      { value: 'People', label: 'Recruitment & Role Realignment' },
+      { value: 'ITIL', label: 'ITSM-Aligned Service Management' },
+    ],
+    useCase:
+      'A Law Firm needed to establish a structured IT services function aligned with modern legal technology practices and the operating model of a contemporary technology department.',
+    challenge:
+      'The organisation needed clear service ownership, the right mix of skills, and consistent ways of working across remote and on-site staff. Existing roles required reassessment, with recruitment and redeployment needed to support a cohesive service management model.',
+    solution:
+      'Established a structured, seconded IT services team combining remote and on-site staff, including service managers with defined responsibilities. Led recruitment and the reassignment and upskilling of existing individuals to align roles with business and service needs. Implemented a new ITSM platform to underpin ITIL-aligned service management across incident, request, problem, change, knowledge, asset and configuration management, supported by service-level reporting and continual improvement.',
+    technologies: ['ITSM', 'ITIL Service Management', 'Technical Secondment', 'Hybrid Service Delivery', 'Recruitment & Role Realignment', 'Service Management'],
+  },
+  {
     slug: 'public-sector-databricks-finops',
+    sector: 'PUBLIC SECTOR • DATA & FINOPS',
     sector: 'PUBLIC SECTOR • DATA & FINOPS',
     sectorColor: 'blue',
     title: 'Centralised Databricks DataLake & Multi-Tenant FinOps',
