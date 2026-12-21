@@ -2,6 +2,7 @@ import React from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, CheckCircle2 } from 'lucide-react';
 import { SERVICES, BRAND } from '../data/siteData';
+import { SERVICE_AREAS } from '../data/serviceAreas';
 import { FadeIn, PageShell } from '../components/MotionHelpers';
 
 export default function ServiceDetailPage() {
@@ -34,6 +35,22 @@ export default function ServiceDetailPage() {
               {service.summary}
             </p>
           </FadeIn>
+
+          {SERVICE_AREAS[service.slug]?.length > 0 && (
+            <section aria-labelledby="service-areas-heading" className="mt-12">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#0891B2]">How we can help</span>
+              <h2 id="service-areas-heading" className="mt-2 text-2xl font-extrabold text-[#0B0F19]">Explore {service.title}</h2>
+              <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
+                {SERVICE_AREAS[service.slug].map((area) => (
+                  <Link key={area.slug} to={`/services/${service.slug}/${area.slug}`} className="group flex h-full flex-col rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-card transition-colors hover:border-[#2563EB]/50">
+                    <h3 className="text-lg font-extrabold text-[#0B0F19] group-hover:text-[#2563EB]">{area.title}</h3>
+                    <p className="mt-3 flex-1 text-sm leading-relaxed text-[#64748B]">{area.intro}</p>
+                    <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#2563EB]">Explore service <ArrowRight className="h-4 w-4" aria-hidden="true" /></span>
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
 
           <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
             <FadeIn delay={0.08}>
