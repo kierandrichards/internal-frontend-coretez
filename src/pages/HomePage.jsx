@@ -205,7 +205,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn className="text-center max-w-2xl mx-auto">
             <span className="text-xs font-bold uppercase tracking-wider text-[#0891B2]">
-              OUR METHODOLOGY • KANBAN PROJECT MANAGEMENT
+              OUR METHODOLOGY • KANBAN, SPENT LED PROJECT MANAGEMENT
             </span>
             <h2 className="mt-2 text-3xl sm:text-4xl font-extrabold text-[#0B0F19]">
               Idea • Design • Delivery • Continual Support
@@ -282,7 +282,7 @@ export default function HomePage() {
                   Claim Your Free 1-Hour Consultancy & Cloud Spend Review
                 </h2>
                 <p className="mt-4 text-sm sm:text-base text-slate-300 max-w-2xl mx-auto">
-                  Whether you want to cut recurring Azure/AWS spend, plan a Databricks Lakehouse, or evaluate local AI models—let’s spend an hour reviewing your architecture with zero obligation.
+                  Whether you want to cut recurring Azure/AWS spend, plan a Microsoft Fabric or Databricks led lakehouse, or evaluate local AI models—let’s spend an hour reviewing your architecture with zero obligation.
                 </p>
                 <div className="mt-8">
                   <Link

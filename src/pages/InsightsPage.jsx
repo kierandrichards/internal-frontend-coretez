@@ -28,7 +28,7 @@ export default function InsightsPage({ tab = 'articles' }) {
               Practical Engineering Notes & Reusable Tooling
             </h1>
             <p className="mt-4 text-lg text-[#64748B]">
-              Real-world lessons from enterprise cloud migrations, Databricks lakehouses, FinOps audits, and local AI deployments.
+              Real-world lessons from enterprise cloud migrations, Databricks lakehouses, FinOps audits, and AI deployments.
             </p>
           </FadeIn>
 

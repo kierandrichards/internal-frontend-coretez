@@ -17,7 +17,7 @@ export default function ContactPage() {
               Book Your Free 1-Hour Introductory Consultancy & Cloud Review
             </h1>
             <p className="mt-4 text-lg text-[#64748B]">
-              No sales pressure—just a practical 1-hour architectural and cloud spend or optimisation session tailored to your goals.
+              No sales pressure just a practical 1-hour architectural and cloud spend or optimisation session tailored to your goals.
             </p>
           </FadeIn>
 
@@ -49,7 +49,7 @@ export default function ContactPage() {
                         Practical Optimisation Findings
                       </h3>
                       <p className="mt-1 text-sm text-[#64748B]">
-                        Walk away with actionable FinOps, data platform, or AI architecture recommendations you can apply immediately.
+                        Walk away with actionable FinOps, data platform, or AI architecture recommendations you can apply immediately even if your running legacy infrastructure.
                       </p>
                     </div>
                   </div>
@@ -61,7 +61,7 @@ export default function ContactPage() {
                         Clear Scope Options (If Needed)
                       </h3>
                       <p className="mt-1 text-sm text-[#64748B]">
-                        If you want Coretez to partner on delivery, we follow up with a transparent Kanban roadmap and commercial quote.
+                        If you want Coretez to partner on delivery, we follow up with a transparent Kanban sprint led delivery process, with roadmap and quote.
                       </p>
                     </div>
                   </div>
