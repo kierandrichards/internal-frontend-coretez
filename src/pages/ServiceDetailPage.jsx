@@ -13,6 +13,8 @@ export default function ServiceDetailPage() {
     return <Navigate to="/services" replace />;
   }
 
+  const featuredArea = SERVICE_AREAS[service.slug]?.find((area) => area.featured);
+
   return (
     <PageShell>
       <section className="bg-architectural-grid-fade border-b border-[#E2E8F0] py-16 sm:py-24">
@@ -49,6 +51,17 @@ export default function ServiceDetailPage() {
                   </Link>
                 ))}
               </div>
+            </section>
+          )}
+
+          {featuredArea && (
+            <section aria-labelledby="featured-service-heading" className="mt-8 rounded-2xl border border-[#BFDBFE] bg-[#EFF6FF] p-6 sm:p-8">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Real-time data architecture</span>
+              <h2 id="featured-service-heading" className="mt-2 text-2xl font-extrabold text-[#0B0F19]">{featuredArea.title}</h2>
+              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#64748B]">{featuredArea.featureDescription}</p>
+              <Link to={`/services/${service.slug}/${featuredArea.slug}`} className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#2563EB] hover:underline">
+                Explore {featuredArea.title} <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
             </section>
           )}
 

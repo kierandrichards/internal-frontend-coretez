@@ -4,14 +4,16 @@ import { ArrowLeft, ArrowRight, CheckCircle2 } from 'lucide-react';
 import { SERVICES } from '../data/siteData';
 import { SERVICE_AREAS } from '../data/serviceAreas';
 import { FadeIn, PageShell } from '../components/MotionHelpers';
+import ServiceArchitectureDiagram from '../components/ServiceArchitectureDiagram';
 
 export default function ServiceAreaPage() {
   const { slug, areaSlug } = useParams();
   const service = SERVICES.find((item) => item.slug === slug);
-  const area = SERVICE_AREAS[slug]?.find((item) => item.slug === areaSlug);
+  const area = SERVICE_AREAS[slug]?.find((item) => item.slug === areaSlug || item.aliases?.includes(areaSlug));
 
   if (!service) return <Navigate to="/services" replace />;
   if (!area) return <Navigate to={`/services/${service.slug}`} replace />;
+  if (area.slug !== areaSlug) return <Navigate to={`/services/${service.slug}/${area.slug}`} replace />;
 
   const related = SERVICE_AREAS[slug].filter((item) => item.slug !== area.slug);
 
@@ -33,6 +35,12 @@ export default function ServiceAreaPage() {
             <p className="mt-5 max-w-3xl text-lg leading-relaxed text-[#64748B]">{area.intro}</p>
           </FadeIn>
 
+          {area.diagram && (
+            <FadeIn className="mt-10">
+              <ServiceArchitectureDiagram type={area.diagram} />
+            </FadeIn>
+          )}
+
           <div className="mt-12 grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,1fr)_290px]">
             <div className="space-y-5">
               {area.sections.map((section, index) => (
@@ -52,6 +60,16 @@ export default function ServiceAreaPage() {
                   </article>
                 </FadeIn>
               ))}
+              {area.relatedService && (
+                <article className="rounded-2xl border border-[#BFDBFE] bg-[#EFF6FF] p-6 shadow-card sm:p-8">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#2563EB]">{area.relatedService.kicker}</span>
+                  <h2 className="mt-3 text-xl font-extrabold text-[#0B0F19] sm:text-2xl">{area.relatedService.title}</h2>
+                  <p className="mt-3 text-sm leading-relaxed text-[#64748B] sm:text-base">{area.relatedService.description}</p>
+                  <Link to={`/services/${service.slug}/${area.relatedService.slug}`} className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#2563EB] hover:underline">
+                    Explore {area.relatedService.title} <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
+                </article>
+              )}
             </div>
 
             <aside className="space-y-5">

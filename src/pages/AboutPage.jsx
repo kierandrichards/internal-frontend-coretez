@@ -51,7 +51,7 @@ export default function AboutPage() {
 								<a href="#enquiry" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#2563EB] hover:text-[#1D4ED8]">Start a conversation <ArrowDown className="h-4 w-4" aria-hidden="true" /></a>
 							</div>
 							<div>
-								<p className="text-base leading-relaxed text-[#475569]">I founded Coretez to offer a direct partnership with experienced technical specialists, combining clear advice with hands-on engineering and delivery.</p>
+								<p className="text-base leading-relaxed text-[#475569]">I founded Coretez to offer a direct partnership with experienced technical specialists & business leaders, combining clear advice with hands-on engineering and delivery.</p>
 								<p className="mt-4 text-sm leading-relaxed text-[#64748B]">More businesses are looking to build AI applications that integrate with their own systems and make better use of their data. I started Coretez to help organisations navigate that journey, from shaping the right strategy and preparing their data to building practical solutions their teams can own.</p>
 								<h3 className="mt-6 text-lg font-extrabold text-[#0B0F19]">Based in Cheltenham, working globally.</h3>
 								<p className="mt-3 text-sm leading-relaxed text-[#64748B]">Whether you’re local to Gloucestershire or working further afield, we collaborate remotely and on-site to help your team move from strategy to practical delivery.</p>
