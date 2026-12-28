@@ -282,7 +282,7 @@ export default function HomePage() {
                   Claim Your Free 1-Hour Consultancy & Cloud Spend Review
                 </h2>
                 <p className="mt-4 text-sm sm:text-base text-slate-300 max-w-2xl mx-auto">
-                  Whether you want to cut recurring Azure/AWS spend, plan a Microsoft Fabric or Databricks led lakehouse, or evaluate local AI models—let’s spend an hour reviewing your architecture with zero obligation.
+                  Whether you want to cut recurring Azure/AWS spend, plan a lakehouse using Databricks and Microsoft Fabric together, or evaluate local AI models—let’s spend an hour reviewing your architecture with zero obligation.
                 </p>
                 <div className="mt-8">
                   <Link

@@ -31,7 +31,7 @@ const engagementModels = [
     title: 'End-to-End Kanban Build',
     points: [
       'Azure / AWS Landing Zones & Kubernetes',
-      'Databricks DataLakes & PowerBI analytics',
+      'Databricks & Microsoft Fabric Data Lakehouses and Power BI analytics',
       'Custom React/C#/Python & local AI delivery',
     ],
     featured: true,

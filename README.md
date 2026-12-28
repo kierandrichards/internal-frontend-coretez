@@ -22,6 +22,8 @@ All core copy, GitHub/LinkedIn URLs, services, case studies, and metrics are cen
 
 Update `BRAND.githubUrl`, `BRAND.linkedinUrl`, and `BRAND.email` there before deploying.
 
+Service subpages and their content are defined in `src/data/serviceAreas.js`; their optional architecture diagrams are rendered by `src/components/ServiceArchitectureDiagram.jsx`.
+
 ## Deploying to Azure Static Web Apps
 1. Push this repository to GitHub or Azure DevOps.
 2. Create an **Azure Static Web App** in the Azure Portal and connect your repository.

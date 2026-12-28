@@ -90,13 +90,14 @@ export const SERVICES = [
     number: '03',
     title: 'Data Engineering & Business Analytics',
     shortTitle: 'Data & Analytics',
-    tagline: 'Centralised Databricks Lakehouses & PowerBI Insights',
+    tagline: 'Databricks & Microsoft Fabric Lakehouses | Power BI Insights',
     summary:
-      'Unify fragmented operational data into governed medallion Data Lakehouse platforms that power real-time PowerBI analytics and compliant public-sector reporting.',
+      'Unify fragmented operational data into governed medallion Data Lakehouse platforms using Databricks and Microsoft Fabric together for Power BI analytics and compliant public-sector reporting, with streamhouse architecture for real-time AI and operational decisions.',
     icon: 'Database',
     deliverables: [
-      'Centralised Databricks medallion DataLake architecture (Bronze/Silver/Gold)',
+      'Medallion Data Lakehouse architecture (Bronze/Silver/Gold) using Databricks and Microsoft Fabric together',
       'Automated ingestion pipelines, data quality checks & lineage governance',
+      'Streamhouse setup with Databricks and Microsoft Fabric for continuous data capture, transformation, governance and serving to AI agents',
       'Microsoft Fabric & PowerBI executive analytics suites',
       'Secure data submission portals with Entra ID Single Sign-On',
     ],
@@ -104,7 +105,8 @@ export const SERVICES = [
       'Single source of truth replacing manual spreadsheet workflows',
       'Strict tenant isolation and GDPR/public-sector compliance',
       'Self-service reporting built for non-technical stakeholders',
-      'Automated data pipelines for ETL and analytics workflows'
+      'Automated data pipelines for ETL and analytics workflows',
+      'Fresh, governed data for AI agents and operational decisions without waiting for scheduled batches',
     ],
   },
   {
@@ -184,7 +186,7 @@ export const SOLUTIONS = [
     badge: 'PUBLIC SECTOR',
     headline: 'Compliant, Cost-Disciplined Platforms for Councils & Shared Services',
     summary:
-      'Helping UK public-sector organisations modernise legacy infrastructure, unify departmental data in Databricks, and achieve strict multi-tenant FinOps control.',
+      'Helping UK public-sector organisations modernise legacy infrastructure, unify departmental data in Databricks and Microsoft Fabric, and achieve strict multi-tenant FinOps control.',
     highlights: [
       'Centralised Databricks DataLake platforms with strict tenant isolation',
       'Local council data submission portals & with Entra ID SSO & Automated ETL',
@@ -263,7 +265,7 @@ export const PROCESS_STAGES = [
   {
     step: '03',
     title: 'Delivery',
-    subtitle: 'Transparent Kanban Engineering',
+    subtitle: 'Transparent Kanban/Sprint led Engineering',
     items: [
       'Continuous 2-week Kanban sprints with live board visibility',
       'Infrastructure as Code, CI/CD & automated testing',
@@ -339,7 +341,7 @@ export const CASE_STUDIES = [
     challenge:
       'Disparate reporting pipelines slowed statutory submissions, while shared Azure subscriptions lacked clear tenant-level cost visibility or automated budget guardrails.',
     solution:
-      'Designed and delivered a governed medallion Databricks DataLake paired with a multi tenant FinOps PowerBI dashboard and Azure Policy controls delivering an immediate 12% cloud spend reduction.',
+      'Designed and delivered a governed medallion Data Lakehouse using Databricks and Microsoft Fabric together, paired with a multi-tenant FinOps Power BI dashboard and Azure Policy controls delivering an immediate 12% cloud spend reduction.',
     technologies: ['Azure Databricks', 'Microsoft Fabric', 'PowerBI', 'Azure Policy', 'Entra ID', 'Bicep'],
   },
   {
@@ -460,9 +462,9 @@ export const INSIGHTS_ARTICLES = [
     category: 'DATA ENGINEERING',
     readTime: '7 min read',
     date: 'September 2026',
-    title: 'Designing Multi-Tenant Databricks Medallion Lakehouses for the Public Sector',
+    title: 'Designing Multi-Tenant Medallion Lakehouses with Databricks & Microsoft Fabric for the Public Sector',
     excerpt:
-      'Patterns for strict tenant isolation, Entra ID RBAC, and clean PowerBI semantic layers without creating maintenance sprawl.',
+      'Patterns for combining Databricks and Microsoft Fabric, strict tenant isolation, Entra ID RBAC, and clean Power BI semantic layers without creating maintenance sprawl.',
   },
 ];
 
